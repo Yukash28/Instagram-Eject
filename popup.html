@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Instagram Eject</title><link rel="stylesheet" href="popup.css"></head>
+<body><main>
+<header><img src="icons/icon48.png" alt="" class="logo"><div><h1>Instagram Eject</h1><p>Distraction ends here.</p></div></header>
+<label for="site">Add a website to eject</label>
+<div class="add-row"><input id="site" type="text" placeholder="e.g. tiktok.com" autocomplete="off"><button id="add">Add</button></div>
+<p class="hint">Enter a domain or URL. Subdomains are included automatically.</p>
+<div class="list-heading"><span>Blocked websites</span><span id="count">0</span></div>
+<ul id="sites" aria-live="polite"></ul><p id="status" role="status"></p>
+<footer>Tabs matching these domains close automatically.</footer>
+</main><script src="popup.js"></script></body></html>
